@@ -1,4 +1,3 @@
-# https://www.youtube.com/channel/UC7tAa4hho37iNv731_6RIOg
 from pymongo import MongoClient
 import asyncio
 import base64
